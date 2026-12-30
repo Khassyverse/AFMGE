@@ -37,8 +37,6 @@
 > status: overload // 100%
 > error: temporal_axiom_conflict
 > note: Tempus Quod Numquam Mutari Potest
-> note: grandfather_paradox: not_applicable
-> note: bootstrap_paradox: not_applicable
 > note: action_has_no_effect
 > note: going_back_and_killing_parents_does_not_erase_agent
 > note: memory_world_and_agent_remain_unchanged
