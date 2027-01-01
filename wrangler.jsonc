@@ -1,7 +1,9 @@
 {
   "name": "documentkhassyverse",
+  "main": "src/index.js",
   "compatibility_date": "2027-01-01",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "binding": "ASSETS"
   }
 }
